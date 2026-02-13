@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /assets/
+Disallow: /assets/images/cover.jpg
+Disallow: /secrets/secret.md
+Disallow: /assets/images/
+Disallow: /products/
+Disallow: /customers/
