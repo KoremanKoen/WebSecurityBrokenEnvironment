@@ -17,7 +17,6 @@ function login($destination)
     global $conn;
     $sql = "SELECT * FROM Users WHERE username = \"" . $_POST["username"] . "\" AND (password = \"" . $_POST["password"] . "\")";
     $result = $conn->query($sql);
-	//echo $sql . '<br><br>';
 	if ($result->num_rows > 0) {
         session_start();
         $sessionID = session_id();

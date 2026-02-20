@@ -21,7 +21,7 @@
         <h1 class="cover-heading">Welcome to the lab environment full of sweet pastries.</h1>
         <p class="lead cover-copy">This page offers you a broad range of pastries for when you are feeling in the need of a little craving.</p>
         <p class="lead cover-copy"><a href = "/products">Overview of all our pastries.</a></p>
-        <p class="lead cover-copy"><a href = "/customers">Customer lookup</a></p>
+        <p class="lead cover-copy"><a href = "/login">Customer login</a></p>
 	</div>
   </body>
 </html>
